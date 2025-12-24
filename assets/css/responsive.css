@@ -1,0 +1,153 @@
+@media screen and (max-width: 991px) {
+    .top-bar {
+        display: none;
+    }
+
+    .hero-container .row {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-left-data h3 {
+        font-size: 1.2rem;
+    }
+
+    .hero-left-data h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-left-data p {
+        font-size: 0.9rem;
+    }
+.company-image{
+    text-align: center;
+}
+    .company-image img {
+        width: 80% !important;
+    }
+
+    .hero-right {
+        margin-bottom: 0px;
+    }
+
+    .hero-right {
+        margin-top: 60px;
+    }
+
+    .hero-right img {
+        width: 50%;
+    }
+
+    .publishing-service-left h2 {
+        font-size: 2rem;
+    }
+
+    .publishing-service {
+        padding-top: 44px;
+    }
+
+    .publishing-journey {
+        padding: 44px 0;
+    }
+
+    .publishing-service-left h2,
+    .publishing-service-left p {
+        text-align: center;
+    }
+
+    .service-header {
+        padding-bottom: 26px;
+    }
+
+    .service-header h2 {
+        font-size: 2rem;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .section-title {
+        margin-bottom: 34px;
+    }
+
+    .genre-tabs {
+        margin-bottom: 28px;
+    }
+
+    .tab-pane-custom-data, .tab-pane-custem-images {
+        text-align: center;
+        width: 100%;
+    }
+
+    .tab-pane-custem-images img {
+        width: 30%;
+    }
+
+    .publishing-service-left {
+        margin-bottom: 40px;
+    }
+
+    .publishing-service-right img {
+        width: 50%;
+    }
+
+    .publishing-experience {
+        margin-top: 40px;
+    }
+
+    .book-journey-slider {
+        margin-top: 280px;
+    }
+
+    .book-image {
+        margin-top: -300px;
+    }
+
+    .book-img {
+        align-items: unset;
+        min-height: unset;
+        height: 100%;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .arrow-controls {
+        left: 50px;
+        top: 35%;
+
+    }
+
+    .book-content {
+        position: unset;
+        text-align: center;
+    }
+
+    .book-content-header {
+        position: unset;
+        margin-top: 20px;
+    }
+
+    .book-content-buttons {
+        position: unset;
+        margin-top: 30px;
+    }
+
+    .description {
+        margin-top: 0px;
+        padding-top: 26px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .arrow-controls {
+        left: 20px;
+        top: 35%;
+
+    }
+
+    .book-card {
+        padding: 20px;
+    }
+}

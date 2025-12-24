@@ -319,8 +319,8 @@
 
 .hero-right img {
     align-items: unset;
-    width: auto;
     height: auto;
+    width: 100%;
 }
 
 .hero-right img {
@@ -352,9 +352,12 @@
 
 
 /* Campany Start */
-
+.company{
+    overflow: hidden;
+}
 .company .container {
     padding: 30px 0;
+
 
     border-bottom: 1px solid #D9D9D9;
 }
@@ -498,6 +501,8 @@
 }
 
 .section-title h2 {
+    font-size: 2.2rem;
+    font-family: var(--my-font);
     font-weight: 700;
 }
 
@@ -549,6 +554,18 @@
 }
 
 /* Content Area */
+.tab-pane-custem-images {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+}
+
+.tab-pane-custem-images img {
+    width: 39%;
+}
+
 .tab-content-wrapper {
     padding: 40px 0;
 }
@@ -584,7 +601,7 @@
 /* <!-- PULISHING JOURNEY END --> */
 
 
-
+/* SERVICES START */
 .service {
     background: url('/assets/images/services-bg.webp');
     color: #FFFFFF;
@@ -607,9 +624,11 @@
     font-family: var(--my-font);
     font-weight: 300;
 }
-.service-boxes{
+
+.service-boxes {
     margin-bottom: 40px;
 }
+
 .service-box {
     padding: 10px 16px;
     border: 1px solid #FFFFFF;
@@ -643,5 +662,204 @@
 .service-box:hover h3,
 .service-box:hover p {
     color: var(--primary-color);
-        transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
 }
+
+/* SERVICE END */
+
+/* EVERY STEP START */
+.every-step {
+    margin-top: 80px;
+    overflow: hidden;
+}
+
+.every-step-left-boxes .every-step-box {
+    text-align: end;
+}
+
+.every-step-header-container h2 {
+    font-size: 2.2rem;
+    font-family: var(--my-font);
+    font-weight: 600;
+    color: #212529;
+    margin-bottom: 16px;
+}
+
+.every-step-header-container p {
+    font-size: 1rem;
+    font-family: var(--my-font);
+    font-weight: 400;
+    color: #212529;
+    margin-bottom: 0px;
+}
+
+.every-step-bottom-container {
+    margin-top: 50px;
+}
+
+.every-step-box {
+    margin-bottom: 30px;
+}
+
+.every-step-box h3 {
+    color: #4B216A;
+    font-family: var(--my-font);
+    font-size: 1.9rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.every-step-box h4 {
+    color: #212529;
+    font-family: var(--my-font);
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.every-step-box p {
+    color: #212529;
+    font-family: var(--my-font);
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+/* EVERY STEP END */
+
+
+/* Book Journey Slider Start */
+.book-journey-slider {
+    margin-top: 400px;
+}
+
+.book-wrapper {
+    padding: 60px 0;
+}
+
+.book-card {
+    border-radius: 18px;
+    padding: 40px;
+
+    background: #F9F9F9;
+    border: 1px solid #E6E6E6;
+
+}
+
+.book-image {
+    position: relative;
+    margin-top: -400px;
+}
+
+.book-img {
+    display: flex;
+    /* Makes the container a flexbox */
+    align-items: stretch;
+    /* Items stretch to fill the cross axis (height) */
+    min-height: 500px;
+    width: 100%;
+
+}
+
+.book-image img {
+    width: auto;
+    height: auto;
+    /* height: auto; */
+    /* height: 100%; */
+
+    /* box-shadow:0 10px 30px rgba(0,0,0,0.2); */
+}
+
+.book-content-header {
+    position: absolute;
+    bottom: 80px;
+}
+
+/* Arrows */
+.arrow-controls {
+    position: absolute;
+    left: -40px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.arrow-controls button {
+    border: 1px solid #ccc;
+    background: #fff;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    font-size: 14px;
+}
+
+/* Right Content */
+.book-content h2 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.author {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.book-content-buttons {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 30px;
+    position: absolute;
+    bottom: -80px;
+    width: 100%;
+}
+
+.book-content-buttons .secondary-btns {
+    margin: 0;
+}
+
+.book-content {
+    position: relative;
+}
+
+.btn-primary-custom {
+    background: #6b1c3b;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 30px;
+}
+
+.btn-outline-custom {
+    border: 1px solid #333;
+    padding: 10px 22px;
+    border-radius: 30px;
+    background: transparent;
+}
+
+.description {
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+.description h3 {
+    margin-bottom: 14px;
+    font-family: var(--my-font);
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+
+.description p {
+    padding-bottom: 10px;
+    font-size: 1rem;
+}
+
+/* @media(max-width:768px) {
+    .arrow-controls {
+        position: static;
+        flex-direction: row;
+        margin-bottom: 15px;
+    }
+} */
+
+/* Book Journey Slider End */
