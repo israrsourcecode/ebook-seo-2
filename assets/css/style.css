@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
 
 * {
     padding: 0;
@@ -83,7 +83,9 @@
     transform: scale(1);
 }
 
-/* Scroll Animation En */
+/* Scroll Animation End */
+
+
 
 
 
@@ -204,30 +206,195 @@
     transition: all 0.3s ease-in-out;
 }
 
+/* Pop UP Start */
+.modal {
+    overflow: hidden !important;
+}
 
-.modal-body .hero-form {
+
+.modal-dialog {
+    width: 70vw;
+    max-width: 70vw;
+    height: fit-content;
+    margin: 80px auto;
+    background: url("/assets/images/pop-up1.webp") center / cover no-repeat;
+    object-fit: contain;
+    transform: scale(0);
+    transition: transform 0.4s ease-in-out;
+}
+
+.modal.show .modal-dialog {
+    transform: scale(1);
+}
+
+.pop-up-close-btn {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+.pop-up-close-btn img {
     width: 100%;
-    background: var(--second-primary-color) !important;
-    box-shadow: none !important;
-}
-
-.modal-header {
-    color: #fff;
-}
-
-.modal-header button {
-    color: #fff !important;
-    filter: brightness(0) invert(1) !important;
-}
-
-.modal-body .hero-form .form-btn {
-    margin-top: 15px;
-    text-align: center;
 }
 
 .modal-content {
-    background: var(--second-primary-color) !important;
+    height: 100%;
+    background: transparent;
+    border: none;
 }
+
+.modal-heading {
+    margin-top: 100px;
+
+}
+
+.modal-heading h2 {
+    font-family: "Cinzel Decorative";
+    font-size: 2.9rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Optional: make body scroll if content overflows */
+.modal-body {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.modal-header, .modal-footer {
+    border: none;
+}
+
+/* Counter Start */
+.counter {
+    position: relative;
+    overflow: hidden;
+    width: fit-content;
+}
+
+.counter-line {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(to right, rgba(9, 111, 203, 0.95) 0%, rgba(0, 198, 241, 1) 100%);
+}
+
+.counter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    gap: 6px;
+}
+
+/* Number boxes */
+.time-box {
+    background: #fff;
+    color: #0879D0;
+    font-family: 'Poppins', sans-serif;
+    font-size: 3.4rem;
+    font-weight: 700;
+    width: 58px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+}
+
+/* Colon dots */
+.colon {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.colon span {
+    width: 12px;
+    height: 12px;
+    background: #FFF;
+
+    border-radius: 50%;
+}
+
+.counter-offer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    background: #ffff;
+    padding: 10px 0;
+}
+
+.counter-offer h2 {
+    font-family: "Cinzel Decorative";
+    margin: 0;
+    font-size: 2.6rem;
+    font-weight: 600;
+    color: #0877CF;
+}
+
+.counter-offer span {
+    font-family: "Cinzel Decorative";
+    margin: 0;
+    margin-right: 10px;
+    font-size: 3rem;
+    font-weight: 800;
+    color: #0877CF;
+}
+
+.counter-offer span {
+    animation: zoom-in-out 2s ease-in-out infinite;
+    /* transform-origin: center center; */
+}
+
+.counter-offer span:hover {
+    animation-play-state: paused;
+}
+
+/* Keyframes */
+@keyframes zoom-in-out {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(0.8);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Counter Start */
+.order-now {
+    margin-top: 40px;
+    margin-bottom: 50px;
+    text-align: center;
+
+}
+
+.order-now a {
+    text-decoration: none;
+    color: #0877CF;
+    font-family: "poppins";
+    font-size: 1.1rem;
+    font-weight: 700;
+    padding: 10px 30px;
+    background: #FFFFFF;
+    border-radius: 7px;
+    transition: all 0.3s ease-in-out;
+}
+
+.order-now a:hover {
+    background: rgb(255, 62, 62);
+    color: #FFFF;
+
+}
+
+/* Pop UP End*/
 
 /* Header End */
 
@@ -277,6 +444,7 @@
 }
 
 .primary-btn-common {
+    text-decoration: none;
     border-radius: 58.0624px;
     border: 1px solid #FFFFFF;
     color: #FFFFFF;
@@ -287,6 +455,8 @@
 }
 
 .primary-btn-active {
+    text-decoration: none;
+
     background: #FFFFFF;
     border-radius: 58.0624px;
     color: #351D46;
@@ -352,9 +522,10 @@
 
 
 /* Campany Start */
-.company{
+.company {
     overflow: hidden;
 }
+
 .company .container {
     padding: 30px 0;
 
@@ -604,6 +775,7 @@
 /* SERVICES START */
 .service {
     background: url('/assets/images/services-bg.webp');
+    background-attachment: fixed;
     color: #FFFFFF;
     padding: 40px 0;
 }
@@ -669,7 +841,7 @@
 
 /* EVERY STEP START */
 .every-step {
-    margin-top: 80px;
+    padding: 80px 0;
     overflow: hidden;
 }
 
@@ -730,7 +902,7 @@
 
 /* Book Journey Slider Start */
 .book-journey-slider {
-    margin-top: 400px;
+    margin-top: 320px;
 }
 
 .book-wrapper {
@@ -863,3 +1035,388 @@
 } */
 
 /* Book Journey Slider End */
+
+
+/* Book SLider Start  */
+
+
+/* SECTION BACKGROUND */
+.mySwiper {
+    padding: 40px 0;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.mySwiper::selection {
+    background: transparent;
+    color: inherit;
+    /* Keeps the text color the same */
+}
+
+.services-slider {
+    background: url('/assets/images/services-bg.webp');
+    height: fit-content;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 80px 0 120px;
+    color: #fff;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* HEADINGS */
+.services-slider h2 {
+    font-weight: 700;
+    font-family: var(--my-font);
+    font-size: 2.4rem;
+    margin-bottom: 15px;
+}
+
+.services-slider p {
+    /* max-width: 720px; */
+    font-size: 1rem;
+    font-family: var(--my-font);
+    font-weight: 400;
+    /* margin: 0 auto 60px; */
+}
+
+/* SLIDER */
+.mySwiper {
+    margin-top: 80px;
+    padding: 0;
+    padding-bottom: 10px;
+    overflow: visible;
+}
+
+.mySwiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s ease;
+
+    margin-top: 36px;
+}
+
+.book-frame {
+    height: 280px;
+    /* SAME HEIGHT FOR ALL */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.book-cover {
+    max-height: 100%;
+    width: auto;
+    transition: 0.4s ease;
+    opacity: 0.5;
+    object-fit: contain;
+}
+
+.mySwiper .swiper-slide-active {
+    margin-top: 0px !important;
+
+}
+
+.swiper-slide-active .book-cover {
+    height: 100%;
+    opacity: 1;
+    padding: 10px;
+    margin-bottom: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+    transform: scale(1.4);
+}
+
+/* NAVIGATION */
+.swiper-nav {
+    position: absolute;
+    bottom: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 15px;
+    /* margin-top: 20px; */
+    /* margin-bottom: 10px; */
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    position: static;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1px solid #fff;
+    color: #fff;
+}
+
+.swiper-button-prev::after,
+.swiper-button-next::after {
+    font-size: 18px;
+}
+
+/* Book SLider End */
+
+
+
+/* Ghost Writing Start */
+.ghost-writing {
+    margin-top: 80px;
+}
+
+.ghost-writing-heading h2 {
+    color: #212121;
+    font-family: var(--my-font);
+    font-size: 2.4rem;
+    font-weight: 600;
+}
+
+.ghost-writing-heading p {
+    color: #212121;
+    font-family: var(--my-font);
+    font-weight: 600;
+    margin-bottom: 80px;
+}
+
+.ghost-writing-box {
+    background: rgba(248, 239, 255, 0.62);
+    position: relative;
+    padding: 10px 14px;
+    margin-bottom: 35px;
+}
+
+.ghost-writing-box-no {
+    position: absolute;
+    top: -4px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ffff;
+    background: #4B216A;
+    border-radius: 879.167px;
+    animation: blinking 1s ease-out infinite;
+}
+
+@keyframes blinking {
+    0% {
+        box-shadow: 0 0 0 0 rgba(145, 73, 196, 0.33);
+        opacity: 0.9;
+    }
+
+    50% {
+        box-shadow: 0 0 0 10px rgba(76, 33, 106, 0.329);
+        opacity: 1;
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(145, 73, 196, 0.33);
+        opacity: 0.9;
+    }
+}
+
+
+.ghost-writing-box-no p {
+    color: #ffff;
+    margin-bottom: 0;
+    padding: 10px 13px;
+}
+
+.ghost-writing-box-img {
+    padding-top: 30px;
+}
+
+.ghost-writing-box-data h3 {
+    font-size: 1.4rem;
+    font-family: var(--my-font);
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.ghost-writing-box-data p {
+    font-size: 1rem;
+    font-family: var(--my-font);
+    font-weight: 400;
+    margin-bottom: 0;
+    padding-bottom: 20px;
+
+}
+
+/* OUR BOOK START */
+
+.our-book .container {
+    background: url('/assets/images/our-book-bg.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* background-attachment: fixed; */
+    color: #fff;
+    /* padding-bottom: 120px; */
+
+}
+
+.our-book-data {
+    padding: 60px 40px;
+}
+
+.our-book-data h2 {
+    font-family: var(--my-font);
+    font-size: 2.4rem;
+    margin-bottom: 16px;
+    font-weight: 500;
+}
+
+.our-book-data p {
+    font-family: var(--my-font);
+    font-size: 1rem;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.phone .primary-btn-common {
+    font-size: 1.2rem;
+    padding: 6px 10px;
+    margin-right: 14px;
+}
+
+.phone-data span {
+    font-size: 1rem;
+    display: block;
+    font-family: var(--my-font);
+}
+
+.phone-data-heading {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+
+.our-book-img {
+    transform: scale(1.2);
+    width: 100%;
+    margin-bottom: -100px;
+}
+
+
+/* OUR BOOK END */
+
+
+/* Testimonial Start */
+.testimonial {
+    margin-top: 90px;
+}
+
+.testimonial-header {
+    margin-bottom: 20px;
+}
+
+.testimonial-header h2 {
+    font-family: var(--my-font);
+    font-weight: 500;
+    font-size: 2.9rem;
+    margin-bottom: 4px;
+}
+
+.testimonial-header p {
+    font-family: var(--my-font);
+    font-weight: 400;
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.testimonial-box {
+    background-color: #000;
+
+}
+
+.testimonial-main {
+    margin-left: -200px;
+}
+
+.testimonial-slide {
+    /* float: left; */
+    height: fit-content;
+    width: 100%;
+    background: #FFFFFF;
+    box-shadow: 3.20305px 3.20305px 38.4366px rgba(0, 0, 0, 0.09);
+    border-radius: 8px;
+    padding: 40px 20px;
+}
+
+.testimonial-slide-header {
+    margin-bottom: 20px;
+}
+
+.testimonial-data {
+    margin-bottom: 40px;
+    padding-right: 50px;
+}
+
+.testimonial-data p {
+    margin-bottom: 0;
+}
+
+.stars i {
+    color: #FFBA00;
+    background: #F4F3EF;
+    border-radius: 3.43333px;
+    padding: 4px;
+    font-size: 1.2rem;
+
+}
+
+.testimonial-footer-left-name {
+    margin-left: 8px;
+}
+
+.testimonial-footer-left-name h3 {
+    font-family: var(--my-font);
+    margin-bottom: 0px;
+    font-size: 1.3rem;
+    font-weight: 500;
+}
+
+.testimonial-footer-left-name p {
+    font-family: var(--my-font);
+    margin-bottom: 0px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    margin-left: 5px;
+}
+
+.testimonial-footer-left-arrow,
+.testimonial-footer-right-arrow {
+    font-size: 1.4rem;
+    font-weight: 600;
+    border-radius: 6px;
+    background: #F8EEFF;
+    color: #93162C;
+    padding: 8px 14px;
+}
+
+.testimonial-slide-menu-img.active {
+    background: linear-gradient(135deg, rgba(147, 22, 44, 1) 0%, rgba(39, 17, 55, 1) 100%);
+    border-radius: 50px;
+}
+
+.testimonial-slide-menu-img img {
+    padding: 12px;
+
+}
+
+/* FAQ START  */
+.faq {
+    margin-top: 80px;
+}
+
+.faq-header h2 {
+    font-family: var(--my-font);
+    font-weight: 500;
+    font-size: 2.9rem;
+    margin-bottom: 30px;
+}
+.accordion-button:not(.collapsed)::after,
+.accordion-button::after {
+    background-image: none;
+}
+
+/* FAQ End */

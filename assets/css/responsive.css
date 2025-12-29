@@ -1,4 +1,87 @@
+@media screen and (max-width: 1040px) {
+
+    /* our book start */
+    .our-book-container .row {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .our-book-data-main {
+        width: 100%;
+        text-align: center;
+    }
+
+    .our-book-data {
+        padding: 40px 40px;
+        text-align: center;
+    }
+
+    .our-book .container {
+        padding: 0;
+    }
+
+    .our-book-btn {
+        margin-bottom: 64px;
+        justify-content: center;
+        overflow: hidden;
+    }
+
+    /* our book end */
+}
+
 @media screen and (max-width: 991px) {
+
+    /* Pop Up Start */
+    .modal-heading h2 {
+        font-size: 2rem;
+    }
+
+    .modal-heading {
+        margin-top: 70px;
+
+    }
+
+    .pop-up-close-btn {
+        /* width: 80%; */
+        text-align: right;
+    }
+
+    .pop-up-close-btn img {
+
+        width: 70%;
+    }
+
+    .time-box {
+        font-size: 2.4rem;
+        width: 36px;
+        height: 48px;
+    }
+
+    .colon {
+        gap: 16px;
+    }
+
+    .colon span {
+        width: 8px;
+        height: 8px;
+    }
+
+    .counter-offer span {
+        font-size: 2rem;
+    }
+
+    .counter-offer h2 {
+        font-size: 1.6rem;
+    }
+
+    .order-now a {
+        padding: 10px 6px;
+        font-size: 0.9rem;
+    }
+
+    /* Pop Up End */
+
     .top-bar {
         display: none;
     }
@@ -19,9 +102,11 @@
     .hero-left-data p {
         font-size: 0.9rem;
     }
-.company-image{
-    text-align: center;
-}
+
+    .company-image {
+        text-align: center;
+    }
+
     .company-image img {
         width: 80% !important;
     }
@@ -137,6 +222,19 @@
         margin-top: 0px;
         padding-top: 26px;
     }
+
+    .book-frame {
+        height: 226px;
+    }
+
+/* Our Book Start */
+.our-book-data h2 {
+    font-size: 2rem;
+}
+.our-book-data p {
+    font-size: 0.9rem;
+}
+/* Our Book End */
 }
 
 
@@ -149,5 +247,104 @@
 
     .book-card {
         padding: 20px;
+    }
+}
+
+@media screen and (max-width: 521px) {
+
+    /* POP up Start */
+    .modal-dialog button {
+        width: 14% !important;
+    }
+
+    .modal-dialog {
+        width: 90vw;
+    }
+
+    .modal-heading {
+        margin-top: 44px;
+    }
+
+    .modal-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .time-box {
+        font-size: 2rem;
+        width: 29px;
+        height: 43px;
+    }
+
+    .counter-offer h2 {
+        font-size: 1.2rem;
+    }
+
+    .counter-offer span {
+        font-size: 1.6rem;
+    }
+
+    .order-now {
+        margin-top: 32px;
+        margin-bottom: 36px;
+    }
+
+    .order-now a {
+        padding: 8px 6px;
+        font-size: 0.8rem;
+    }
+
+    /* POP up End */
+
+    .book-frame {
+        height: 290px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 376px) {
+    .modal-heading h2 {
+        font-size: 1.4rem;
+    }
+
+    .counter-offer h2 {
+        font-size: 1rem;
+    }
+
+    .counter-offer span {
+        font-size: 1.4rem;
+    }
+
+    .counter-offer {
+        margin-top: 22px;
+    }
+
+    .time-box {
+        font-size: 1.6rem;
+        width: 23px;
+        height: 34px;
+    }
+
+    .counter {
+        gap: 4px;
+    }
+
+    .colon {
+        gap: 9px;
+    }
+
+    .colon span {
+        width: 6px;
+        height: 6px;
+    }
+
+    .counter-offer {
+        padding: 4px 0;
+    }
+
+    .order-now {
+        margin-top: 20px;
+        margin-bottom: 32px;
     }
 }
